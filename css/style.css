@@ -1,0 +1,361 @@
+/* =============================================
+   TUGAS 1 PORTOFOLIO - Custom Stylesheet
+   Consistent & Polished Design
+   ============================================= */
+
+/* --- Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;700&display=swap');
+
+/* --- CSS Variables --- */
+:root {
+    --primary:    #18bc9c;
+    --secondary:  #2c3e50;
+    --accent:     #e74c3c;
+    --light-bg:   #f8f9fa;
+    --sidebar-bg: #ffffff;
+    --border:     #dee2e6;
+    --shadow:     0 2px 12px rgba(0,0,0,0.08);
+    --radius:     10px;
+}
+
+/* --- Base --- */
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Lato', sans-serif;
+    background: #f0f2f5;
+    color: #2c3e50;
+    min-height: 100vh;
+}
+
+h1, h2, h3, .page-title {
+    font-family: 'Playfair Display', serif;
+}
+
+/* =============================================
+   HEADER / CAROUSEL
+   ============================================= */
+.header-section {
+    width: 100%;
+}
+
+.carousel-bg {
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.carousel-bg-1 {
+    background: linear-gradient(135deg, #2c3e50 0%, #18bc9c 100%);
+}
+
+.carousel-bg-2 {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 50%, #2c3e50 100%);
+}
+
+.carousel-bg-3 {
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 50%, #1abc9c 100%);
+}
+
+.carousel-caption-custom {
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.carousel-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    margin-bottom: 0.25rem;
+    animation: fadeInDown 0.7s ease;
+}
+
+.carousel-subtitle {
+    font-size: 1.1rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    animation: fadeInUp 0.7s ease 0.2s both;
+}
+
+@keyframes fadeInDown {
+    from { opacity:0; transform:translateY(-20px); }
+    to   { opacity:1; transform:translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity:0; transform:translateY(20px); }
+    to   { opacity:1; transform:translateY(0); }
+}
+
+/* =============================================
+   NAVBAR / MENU (12 grid)
+   ============================================= */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+/* =============================================
+   LAYOUT - Container / Sidebar / Main
+   ============================================= */
+.main-wrapper {
+    padding: 1.5rem 1rem;
+    min-height: calc(100vh - 340px);
+}
+
+/* Sidebar: 3 grid */
+.sidebar-col {
+    padding-right: 0.75rem;
+}
+
+/* Main: 9 grid */
+.main-col {
+    padding-left: 0.75rem;
+}
+
+/* =============================================
+   SIDEBAR
+   ============================================= */
+.sidebar-wrapper {
+    position: sticky;
+    top: 60px;
+}
+
+.sidebar-profile {
+    border: none;
+    background: var(--secondary);
+    color: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.sidebar-profile .card-title {
+    color: white;
+}
+
+.sidebar-profile .text-muted {
+    color: rgba(255,255,255,0.6) !important;
+}
+
+.profile-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border: 3px solid var(--primary);
+    padding: 2px;
+}
+
+.profile-avatar {
+    display: flex;
+    justify-content: center;
+}
+
+.sidebar-nav .list-group-item {
+    border-left: 3px solid transparent;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    padding: 0.65rem 1rem;
+}
+
+.sidebar-nav .list-group-item:hover {
+    border-left-color: var(--primary);
+    background: rgba(24,188,156,0.08);
+    color: var(--primary);
+}
+
+.sidebar-nav .list-group-item.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.sidebar-section-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #6c757d;
+    padding: 0.5rem 0.5rem 0.25rem;
+    margin-bottom: 0.25rem;
+}
+
+/* =============================================
+   MAIN CONTENT / PAGES
+   ============================================= */
+.page-content {
+    background: white;
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    box-shadow: var(--shadow);
+    min-height: 400px;
+}
+
+.page-title {
+    font-size: 1.5rem;
+    color: var(--secondary);
+    margin-bottom: 0;
+}
+
+/* =============================================
+   CARDS
+   ============================================= */
+.card {
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+}
+
+.card-header {
+    border-radius: var(--radius) var(--radius) 0 0 !important;
+    font-weight: 600;
+}
+
+/* Hobby cards */
+.hobby-card {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    transition: all 0.2s;
+    cursor: default;
+}
+
+.hobby-card:hover {
+    background: rgba(24,188,156,0.08);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+/* Contact cards */
+.contact-card {
+    border-left: 4px solid var(--primary) !important;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12) !important;
+}
+
+/* =============================================
+   TIMELINE (About page)
+   ============================================= */
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* =============================================
+   TABLES
+   ============================================= */
+.table thead th {
+    font-weight: 700;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(24,188,156,0.05);
+}
+
+/* =============================================
+   DETAIL TABLE
+   ============================================= */
+.detail-table td, .detail-table th {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: top;
+}
+
+/* =============================================
+   FOOTER (Bootstrap Alert - 12 grid)
+   ============================================= */
+.footer-section {
+    margin-top: auto;
+}
+
+.footer-alert {
+    background: var(--secondary) !important;
+    border-color: var(--secondary) !important;
+    color: rgba(255,255,255,0.9) !important;
+    border-radius: 0 !important;
+    padding: 1rem 1.5rem;
+}
+
+.footer-alert a {
+    color: var(--primary) !important;
+}
+
+/* =============================================
+   BUTTONS
+   ============================================= */
+.btn {
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* =============================================
+   BADGES
+   ============================================= */
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* =============================================
+   ALERTS
+   ============================================= */
+.alert {
+    border-radius: var(--radius);
+    font-size: 0.9rem;
+}
+
+/* =============================================
+   FORMS
+   ============================================= */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(24,188,156,0.25);
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 767.98px) {
+    .main-wrapper {
+        padding: 1rem 0.5rem;
+    }
+    .sidebar-col {
+        margin-bottom: 1rem;
+    }
+    .carousel-title {
+        font-size: 1.6rem;
+    }
+    .carousel-bg {
+        height: 160px;
+    }
+    .page-content {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .carousel-title {
+        font-size: 1.3rem;
+    }
+    .carousel-subtitle {
+        font-size: 0.85rem;
+    }
+}
